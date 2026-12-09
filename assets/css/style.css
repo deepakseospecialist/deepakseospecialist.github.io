@@ -162,3 +162,32 @@ tbody tr:last-child td{border-bottom:1px solid var(--line)}
   .stats{grid-template-columns:1fr}
   .kpi-row{grid-template-columns:1fr}
 }
+
+/* ---------- long-form prose ---------- */
+.prose{max-width:720px}
+.prose p{margin:0 0 18px;font-size:17px}
+.prose h2{margin:0 0 16px}
+.prose h3{margin:30px 0 10px;font-size:19px;letter-spacing:-.2px}
+.prose h3:first-child{margin-top:0}
+.prose ul{margin:0 0 18px;padding-left:20px;color:var(--muted);font-size:16px}
+.prose ul li{margin-bottom:7px}
+.prose ul strong{color:var(--ink)}
+.lede p{font-size:19px;color:var(--muted);max-width:660px;margin:0 0 18px}
+.lede p:last-child{margin-bottom:30px}
+
+/* ---------- services / steps with headings ---------- */
+.svc h3{font-size:17px;margin:0 0 8px;letter-spacing:-.2px}
+.svc p{margin:0;font-size:15px;color:var(--muted);line-height:1.6}
+.steps h3{font-size:16px;margin:0 0 6px;letter-spacing:-.1px}
+.steps p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.6}
+
+/* ---------- faq ---------- */
+.faq{display:grid;grid-template-columns:repeat(auto-fill,minmax(400px,1fr));gap:1px;
+  background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.qa{background:#fff;padding:24px 26px}
+.qa h3{font-size:17px;margin:0 0 9px;letter-spacing:-.2px}
+.qa p{margin:0;font-size:15.5px;color:var(--muted);line-height:1.62}
+
+.cs .prose{margin-top:30px}
+.cs .headline{margin-top:0}
+@media(max-width:520px){.faq{grid-template-columns:1fr}.qa{padding:20px}}
