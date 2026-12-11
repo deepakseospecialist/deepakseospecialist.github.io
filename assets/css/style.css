@@ -246,3 +246,17 @@ tbody tr:last-child td{border-bottom:1px solid var(--line)}
 .card .thumb{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;border:1px solid var(--line);border-radius:8px;margin-bottom:16px}
 .see-all{text-align:center;margin:30px 0 0}
 @media(max-width:860px){.stats-3{grid-template-columns:1fr}.proof{grid-template-columns:1fr}}
+
+/* ---------- page heroes, case images, contact ---------- */
+.hero-grid{grid-template-columns:1.1fr 1fr}
+.hero-grid>*{min-width:0}
+.hero-art{width:100%;border-radius:16px;border:1px solid var(--line)}
+.cs-intro{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:start}
+.cs-intro .prose{margin-top:0}
+.cs-intro .prose h3:first-child{margin-top:0}
+.cs-fig{margin:0}
+.cs-img{width:100%;border-radius:12px;border:1px solid var(--line)}
+.contact-cta{margin:28px 0 0!important}
+.cal-box{min-width:280px;height:700px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+@media(max-width:860px){.hero-grid,.cs-intro{grid-template-columns:1fr}.cs-intro{gap:8px}}
+.contact-cards{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
