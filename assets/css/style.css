@@ -220,3 +220,21 @@ tbody tr:last-child td{border-bottom:1px solid var(--line)}
 .ticks li{position:relative;padding-left:26px;margin-bottom:9px;font-size:16px;color:var(--ink2)}
 .ticks li::before{content:"";position:absolute;left:4px;top:9px;width:8px;height:8px;
   border-radius:2px;background:var(--accent)}
+
+/* ---------- portrait + icons ---------- */
+.brand{display:flex;align-items:center;gap:10px}
+.brand img{border-radius:50%;border:1px solid var(--line)}
+.hero{padding:56px 0 40px}
+.hero-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:48px;align-items:center}
+.portrait{width:100%;max-width:430px;justify-self:center}
+.ico{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;
+  border-radius:10px;background:#EEF3FF;color:var(--accent);margin-bottom:14px}
+.ico svg{width:22px;height:22px}
+.stat .ico{display:flex;margin:0 auto 12px}
+.stat .ico + b + span{margin-top:8px}
+.steps li{padding:22px}
+.steps li::before{left:auto;right:22px}
+.contact-list .ico{width:22px;height:22px;background:none;color:#8FB4FF;margin:0 7px 0 0;vertical-align:-5px}
+.contact-list .ico svg{width:15px;height:15px}
+.shot img{height:auto}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}.portrait{max-width:300px;order:-1}}
