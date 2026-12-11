@@ -238,3 +238,11 @@ tbody tr:last-child td{border-bottom:1px solid var(--line)}
 .contact-list .ico svg{width:15px;height:15px}
 .shot img{height:auto}
 @media(max-width:860px){.hero-grid{grid-template-columns:1fr}.portrait{max-width:300px;order:-1}}
+
+/* ---------- home previews ---------- */
+.stats-3{grid-template-columns:repeat(3,1fr)}
+.prev{margin:0}
+.prev img{aspect-ratio:3/2;object-fit:cover;object-position:top}
+.card .thumb{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;border:1px solid var(--line);border-radius:8px;margin-bottom:16px}
+.see-all{text-align:center;margin:30px 0 0}
+@media(max-width:860px){.stats-3{grid-template-columns:1fr}.proof{grid-template-columns:1fr}}
